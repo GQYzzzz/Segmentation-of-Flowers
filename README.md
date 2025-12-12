@@ -1,4 +1,4 @@
-# COMP2005 Coursework Group 3
+# Image Processing Project: Segmentation of Flowers
 
 ## Brief project description
 In this project, we have developed an automated pipeline for flower segmentation.
@@ -20,4 +20,15 @@ Also, there are many functions defined with some parameters as inputs, including
 
 ## Output parameters
 Binary images after segmentation are outputted with 1 representing the flower areas and 0 representing the background.
+
+## Result
+The result for segmentation using the watershed method is as follows. The following image shows the result images
+with original images and ground truths.
+
+![result](result.png)
+
+The following table shows the result of dice coefficient when comparing
+each output image with its ground truth.
+
+![dice](dice.png)
 
