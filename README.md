@@ -1,12 +1,5 @@
 # COMP2005 Coursework Group 3
 
-## Team Members
-- Qianyun Gong: scyqg1@nottingham.ac.uk
-- Sean Bendall: psysb16@nottingham.ac.uk
-- Phebe Ameyaw: psypa3@nottingham.ac.uk
-- Robert Donald: pmyrd10@nottingham.ac.uk
-- Callum Leslie: psycl6@nottingham.ac.uk
-
 ## Brief project description
 In this project, we have developed an automated pipeline for flower segmentation.
 The techniques utilised include colour space conversion, filtering, noise reduction, thresholding and segmentation. 
